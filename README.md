@@ -1,148 +1,98 @@
- Studly
+<!-- Animated README header -->
+<div align="center">
 
-[![Download APK](https://img.shields.io/badge/Download-Android%20APK-2ea44f?style=for-the-badge&logo=android)](https://github.com/irtizah713-rgb/Syllaby-Trackly/releases/latest/download/SyllabyTrackly.2.apk)
+<img src="./img-u7532461602255063313-3-make-a-dark-cinematic-studly-launch-poster.jpg" alt="Studly — academic productivity workspace" width="100%" />
 
-**[⬇️ Download the latest Android APK](https://github.com/irtizah713-rgb/Syllaby-Trackly/releases/latest/download/SyllabyTrackly.2.apk)**
+<br/>
 
-Studly
+<a href="https://github.com/irtizah713-rgb/Studly/releases/download/v1.0.0/SyllabyTrackly.2.apk">
+  <img src="https://img.shields.io/badge/Download-Android%20APK-22C55E?style=for-the-badge&logo=android&logoColor=white" alt="Download Android APK" />
+</a>
+<a href="https://github.com/irtizah713-rgb/Studly">
+  <img src="https://img.shields.io/badge/Open%20Source-GitHub-181717?style=for-the-badge&logo=github" alt="Open source on GitHub" />
+</a>
 
-Your educational experience, Under Control.
+<br/><br/>
 
-SyllabyTrackly is a digital hub that enables students to plan, manage and analyse their education and also aids them in focusing on their work to help them meet their educational goals.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=F5C15D&center=true&vCenter=true&width=650&lines=Plan+smarter.;Track+your+academic+progress.;Focus+with+Pomodoro.;Stay+consistent+with+Studly." alt="Animated Studly tagline" />
 
-It includes educational planning, productivity, gaming, and online collaboration features.
+<br/>
 
-Features
+![Android](https://img.shields.io/badge/Platform-Android-3DDC84?style=flat-square&logo=android&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white)
 
-Syllabus
-Students can make and control educational topics. Students can then sub-divide these into chapters and topics. Students can view which chapters have been studied, and also define which chapters have been studied, re-studied, practiced and/or numericals practiced. Students can analyse how much of a syllabus they have covered. Students can also analyse educational topic specific data.
+</div>
 
-Tasks
-Students can create, amend and categorise tasks. Students can allocate priorities and set due dates for tasks. Students can analyse both completed and outstanding tasks and also utilise a task reminder function.
+---
 
-Notes
-Students can produce and organise notes. Notes can be further categorised by topic and then also by chapter. Students can search for notes, favourite and bookmark notes. Notes will automatically save locally.
+## 📱 App Preview
 
-Focus Mode
-Students can utilise a pomodoro function. Students can individually determine their focus and break periods. Students can analyse previous focus periods. Students can also utilise background noise and switch to silent mode. Students can analyse both daily and weekly focus data.
-Gaming
-Students can earn experience points (XP) and progress through levels. Students can be awarded badges and can also analyse their educational standings. Students can analyse study streaks. Students can also earn Theme Points. Students can then redeem these within a personalisation store.
+<div align="center">
+  <img src="./Gemini_Generated_Image_38dv9i38dv9i38dv%20(1).png" alt="Studly app screens showing academic tasks, focus mode and dashboard" width="92%" />
+</div>
 
-Analytics
-Students can analyse their general educational attainment. Students can analyse how much time that they spend studying. Students can also analyse productivity. Students can analyse chapter coverage and also analyse task completion.
+## ✨ About Studly
 
-Attendance
-Students can utilise a digital, interactive attendance board. Students can analyse their attendance (present, absent and on holiday), and also analyse what percentage of days they were present. Students can analyse monthly attendance data.
+**Studly** is an academic productivity workspace designed to help students organise their studies, manage everyday tasks, monitor progress and build consistent study habits.
 
-Online Study Rooms
-Students can utilise public and private online study rooms. Students can invite friends to rooms. Students can study within themed environments including; Forest, Library and Classroom. Students can co-ordinate group study. Students can analyse real-time online room occupancy. Students can also utilise a text only chat function. Messages will automatically be erased after seven days.
+## 🚀 Features
 
-Profile & Personalisation
-Students can upload profile images. Students can alter their usernames and add bios. Students can analyse their levels and accomplishments. Students can apply profile picture frames and can also personalise their preferred themes.
+| Feature | What it helps you do |
+|---|---|
+| 📚 **Syllabus Tracker** | Organise subjects, chapters and topics while tracking study progress |
+| ✅ **Academic Tasks** | Create tasks, set priorities and due dates, and manage reminders |
+| 📝 **Study Notes** | Create, organise, search and bookmark notes |
+| ⏱️ **Focus Mode** | Use Pomodoro sessions, custom focus periods and ambient sounds |
+| 📊 **Analytics** | Review study time, syllabus coverage and task progress |
+| 📅 **Attendance** | Track attendance and view monthly summaries |
+| 🏆 **XP & Rewards** | Earn experience, progress through levels and personalise your experience |
+| 🎨 **Themes** | Choose from multiple visual themes |
 
-Themes
-Standard
-OLED Black
-Pure White
-Pink
-Navy Blue
+Some broader collaboration and administration capabilities are part of the project's development direction and may evolve.
 
-Seasonal
-Winter
-Spring
-Summer
-Autumn
+## 🛠️ Built With
 
-Admin
-General site data.
-User administration.
-Utiliser data analysis.
-Study room administration.
-Reporting and moderation.
-Experience point and Theme Point administration.
-Site wide announcements.
-Administrative data analysis.
+- **Android**
+- **Kotlin**
+- **Jetpack Compose**
+- **Material 3**
 
-Technology
+## 📥 Download
 
-Android
-Kotlin
-Jetpack Compose
-Material 3
-MVVM
+<div align="center">
 
-Web
-Next.js
-TypeScript
-Responsive design
+### Get Studly for Android
 
-Backend
-Node.js
-NestJS
+[![Download APK](https://img.shields.io/badge/⬇️%20Download%20Studly-Android%20APK-22C55E?style=for-the-badge)](https://github.com/irtizah713-rgb/Studly/releases/download/v1.0.0/SyllabyTrackly.2.apk)
 
-RESTful API
-WebSockets
-Database & Hosting
-PostgreSQL
-Redis
-Object storage
-Whilst the aforementioned technologies represent intended options for the SyllabyTrackly’s backend and hosting, throughout the development process these may change.
-Architecture
-SyllabyTrackly is structured as a cross-platform digital hub comprising:
-1. An android app
-2. A student web application
-3. An admin dashboard
-4. A shared backend API
-5. Database and hosting
-The architectural design focuses on modularity, off-line educational support, scalability and adaptability.
-Objectives
-To ease educational planning.
-To promote regular study.
-To enable students to successfully cover their syllabi.
+[View all releases](https://github.com/irtizah713-rgb/Studly/releases)
 
-To improve student’s focus and productivity.
-To quantify educational attainment.
-To foster educational collaboration.
-To offer a personalisable educational experience.
-Development Plan
-[ ] Architecture
-[ ] Interface and navigation
-[ ] Themed personalisation
-[ ] Syllabus
-[ ] Tasks
-[ ] Notes
-[ ] Focus mode (Pomodoro)
-[ ] Experience points and gaming
-[ ] Analytics
-[ ] Attendance
-[ ] Profiles
-[ ] Backend
-[ ] Authentication
-[ ] Online study rooms
-[ ] Friends and chat
-[ ] Admin dashboard
-[ ] Testing
-[ ] Deployment
-Privacy & Security
-SyllabyTrackly intends to:
-Ensure secure authentication.
-Ensure student data confidentiality.
-Enable role specific admin controls.
-Ensure secure API exchange.
-Allow students to control their own data.
-Include privacy-aware community functionality.
-Status
-In development
-As Studly continues to develop, functionality, architecture and implementation may alter.
-Developer
-This was self initiated and self led in order to develop a student productivity digital hub.
-Project Title – SyllabyTrackly
+</div>
 
-Slogan – Your educational experience, Under Control.
+**Installation:** Download the APK from the release page, open it on your Android device, and follow the installation prompts.
 
-Support
+## 🎯 Project Goals
 
-Should you be intrigued by this project please consider starring its associated repository ⭐.
-All contributions and ideas are valuable in furthering projects development.
+- Make academic planning easier.
+- Help students monitor syllabus progress.
+- Encourage focused and consistent study.
+- Bring study tasks and progress into one workspace.
 
-STUDY SMARTER. TRACK PROGRESS. STAY CONSISTENT.
+## 📌 Project Status
+
+Studly is actively evolving. Features, architecture and implementation may change as development continues.
+
+## ⭐ Support the Project
+
+If Studly interests you, consider giving the repository a ⭐. Suggestions and constructive feedback are welcome!
+
+---
+
+<div align="center">
+
+**STUDY SMARTER. TRACK PROGRESS. STAY CONSISTENT.**
+
+Made with focus. Built for students. 🚀
+
+</div>
