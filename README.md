@@ -64,13 +64,17 @@ Some broader collaboration and administration capabilities are part of the proje
 
 ### Get Studly for Android
 
-[![Download APK](https://img.shields.io/badge/⬇️%20Download%20Studly-Android%20APK-22C55E?style=for-the-badge)](https://github.com/irtizah713-rgb/Studly/releases/download/v1.0.0/SyllabyTrackly.2.apk)
+<a href="https://github.com/irtizah713-rgb/Studly/releases/download/v1.0.0/SyllabyTrackly.2.apk">
+  <img src="https://img.shields.io/badge/Download%20Studly-Android%20APK-22C55E?style=for-the-badge&logo=android&logoColor=white" alt="Download Studly Android APK" />
+</a>
 
-[View all releases](https://github.com/irtizah713-rgb/Studly/releases)
+<br/><br/>
+
+<a href="https://github.com/irtizah713-rgb/Studly/releases">View all releases</a>
 
 </div>
 
-**Installation:** Download the APK from the release page, open it on your Android device, and follow the installation prompts.
+**Installation:** Download the APK, open it on your Android device, and follow the installation prompts.
 
 ## 🎯 Project Goals
 
