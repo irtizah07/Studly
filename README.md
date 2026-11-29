@@ -29,7 +29,7 @@
 ## 📱 App Preview
 
 <div align="center">
-  <img src="./Gemini_Generated_Image_38dv9i38dv9i38dv%20(1).png" alt="Studly app screens showing academic tasks, focus mode and dashboard" width="92%" />
+  <img src="./studly-app-preview.png" alt="Studly app screens showing academic tasks, focus mode and dashboard" width="92%" />
 </div>
 
 ## ✨ About Studly
