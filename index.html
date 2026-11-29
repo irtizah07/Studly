@@ -441,6 +441,68 @@
       .site-header,.eyebrow,.btn-outline,.hero-visual,.float-tag,.feature,.showcase-frame,.download-panel,.menu-toggle{background:#1B1230}
     }
 
+  
+    /* STUDLY_CREATOR_SECTION_V1 — responsive founder spotlight */
+    .creator-section{padding:clamp(64px,9vw,112px) 0}
+    .creator-card{
+      position:relative;isolation:isolate;overflow:hidden;
+      display:grid;grid-template-columns:minmax(0,1.15fr) minmax(230px,.85fr);
+      align-items:center;gap:clamp(26px,5vw,64px);
+      padding:clamp(26px,5vw,58px);border:1px solid rgba(183,148,246,.28);
+      border-radius:32px;
+      background:linear-gradient(135deg,rgba(41,27,67,.82),rgba(22,14,37,.88) 58%,rgba(16,11,27,.94));
+      backdrop-filter:blur(28px) saturate(155%);-webkit-backdrop-filter:blur(28px) saturate(155%);
+      box-shadow:inset 0 1px 0 rgba(245,240,255,.13),0 28px 85px rgba(0,0,0,.38)
+    }
+    .creator-card:before{
+      content:"";position:absolute;z-index:-1;width:360px;height:360px;right:-110px;top:-190px;
+      border-radius:50%;background:radial-gradient(circle,rgba(183,148,246,.24),rgba(128,90,213,.07) 48%,transparent 72%);
+      filter:blur(8px);pointer-events:none
+    }
+    .creator-copy,.creator-profile{position:relative;z-index:1}
+    .creator-eyebrow{
+      display:inline-flex;align-items:center;gap:9px;margin-bottom:17px;
+      color:#CDB7FA;font-size:.76rem;font-weight:750;letter-spacing:.16em;text-transform:uppercase
+    }
+    .creator-eyebrow:before{content:"";width:22px;height:1px;background:#B794F6;box-shadow:0 0 12px rgba(183,148,246,.8)}
+    .creator-title{margin:0 0 12px;color:#F5F0FF;font-size:clamp(2.25rem,5vw,4.2rem);line-height:1.04;letter-spacing:-.055em}
+    .creator-title span{
+      background:linear-gradient(110deg,#E5D5FF,#B794F6 52%,#9870E8);
+      -webkit-background-clip:text;background-clip:text;color:transparent
+    }
+    .creator-description{max-width:560px;margin:0;color:#B5A5D1;font-size:1rem;line-height:1.8}
+    .creator-profile{
+      display:flex;flex-direction:column;gap:12px;padding:22px;
+      border:1px solid rgba(183,148,246,.22);border-radius:24px;
+      background:rgba(16,11,27,.48);box-shadow:inset 0 1px 0 rgba(245,240,255,.08)
+    }
+    .creator-profile-label{margin:0 0 3px;color:#9583B5;font-size:.7rem;font-weight:750;letter-spacing:.14em;text-transform:uppercase}
+    .creator-social{
+      display:flex;align-items:center;justify-content:space-between;gap:12px;
+      min-width:0;padding:14px 15px;border:1px solid rgba(183,148,246,.18);border-radius:15px;
+      color:#E9DFFF;text-decoration:none;background:rgba(41,27,67,.55);
+      transition:transform .22s ease,border-color .22s ease,background .22s ease,box-shadow .22s ease
+    }
+    .creator-social:hover{transform:translateY(-3px);border-color:rgba(183,148,246,.55);background:rgba(58,39,91,.72);box-shadow:0 12px 28px rgba(0,0,0,.2)}
+    .creator-social-main{display:flex;align-items:center;gap:11px;min-width:0}
+    .creator-social-icon{
+      display:grid;place-items:center;flex:0 0 38px;width:38px;height:38px;border-radius:12px;
+      color:#E5D5FF;background:linear-gradient(145deg,rgba(183,148,246,.24),rgba(128,90,213,.13));
+      border:1px solid rgba(183,148,246,.22);font-size:1rem;font-weight:800
+    }
+    .creator-social-text{display:flex;flex-direction:column;min-width:0;gap:3px}
+    .creator-social-text strong{color:#F5F0FF;font-size:.92rem}
+    .creator-social-text small{overflow:hidden;color:#B5A5D1;font-size:.78rem;text-overflow:ellipsis;white-space:nowrap}
+    .creator-social-arrow{color:#B794F6;font-size:1.1rem}
+    .creator-signature{margin:3px 0 0;color:#9583B5;font-size:.75rem;text-align:center}
+    @media(max-width:720px){
+      .creator-section{padding:58px 0}
+      .creator-card{grid-template-columns:1fr;gap:26px;border-radius:25px}
+      .creator-profile{padding:16px}
+      .creator-title{font-size:clamp(2.35rem,11vw,3.5rem)}
+    }
+    @media(prefers-reduced-motion:reduce){.creator-social{transition:none}.creator-social:hover{transform:none}}
+
   </style>
   <!-- Google Analytics 4 -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-JW86DNQ6G9"></script>
@@ -516,6 +578,30 @@
       </div>
     </section>
   </main>
+
+    <section class="creator-section section" id="creator" aria-labelledby="creator-heading">
+      <div class="wrap">
+        <div class="creator-card">
+          <div class="creator-copy">
+            <div class="creator-eyebrow">The person behind Studly</div>
+            <h2 class="creator-title" id="creator-heading">Built with purpose.<br><span>Created by Irtiza.</span></h2>
+            <p class="creator-description">Studly is a student-focused project built to make learning, planning and everyday progress feel simpler. Follow the journey or explore the code behind the project.</p>
+          </div>
+          <div class="creator-profile" aria-label="Creator links">
+            <p class="creator-profile-label">Connect with the creator</p>
+            <a class="creator-social" href="https://www.instagram.com/irtizah.4?evlk=YW9nZXNueTF3NWZt" target="_blank" rel="noopener noreferrer" aria-label="Instagram profile of Irtiza">
+              <span class="creator-social-main"><span class="creator-social-icon" aria-hidden="true">◎</span><span class="creator-social-text"><strong>Irtiza</strong><small>@irtizah.4 · Instagram</small></span></span>
+              <span class="creator-social-arrow" aria-hidden="true">↗</span>
+            </a>
+            <a class="creator-social" href="https://github.com/irtizah713-rgb" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile of Irtiza">
+              <span class="creator-social-main"><span class="creator-social-icon" aria-hidden="true">⌘</span><span class="creator-social-text"><strong>GitHub</strong><small>github.com/irtizah713-rgb</small></span></span>
+              <span class="creator-social-arrow" aria-hidden="true">↗</span>
+            </a>
+            <p class="creator-signature">Designed, developed &amp; maintained by Irtiza.</p>
+          </div>
+        </div>
+      </div>
+    </section>
   <footer class="site-footer">
     <div class="wrap">
       <div class="footer-grid">
@@ -525,14 +611,14 @@
         </div>
         <div>
           <h3 class="footer-title">Explore</h3>
-          <div class="footer-links"><a href="#features">Features</a><a href="#preview">App preview</a><a href="#download">Download</a></div>
+          <div class="footer-links"><a href="#features">Features</a><a href="#preview">App preview</a><a href="#download">Download</a><a href="#creator">Creator</a></div>
         </div>
         <div>
           <h3 class="footer-title">Project</h3>
           <div class="footer-links"><a href="https://github.com/irtizah713-rgb/Studly">GitHub repository ↗</a><a href="https://github.com/irtizah713-rgb/Studly/releases">All releases ↗</a></div>
         </div>
       </div>
-      <div class="footer-bottom"><span>© 2026 Studly. All rights reserved.</span><span>Study smarter. Track progress. Stay consistent.</span></div>
+      <div class="footer-bottom"><span>© 2026 Irtiza. All rights reserved.</span><span>Studly is created and maintained by Irtiza.</span></div>
     </div>
   </footer>
 
