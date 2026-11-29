@@ -504,6 +504,35 @@
     @media(prefers-reduced-motion:reduce){.creator-social{transition:none}.creator-social:hover{transform:none}}
 
   
+
+    /* THANK YOU SECTION */
+    .thanks-section{padding-top:clamp(54px,7vw,88px);padding-bottom:clamp(54px,7vw,88px)}
+    .thanks-card{
+      position:relative;isolation:isolate;overflow:hidden;max-width:920px;margin-inline:auto;
+      padding:clamp(30px,6vw,66px);text-align:center;border:1px solid rgba(183,148,246,.28);
+      border-radius:30px;background:linear-gradient(145deg,rgba(41,27,67,.94),rgba(22,14,37,.97));
+      box-shadow:inset 0 1px 0 rgba(245,240,255,.12),0 24px 70px rgba(0,0,0,.34)
+    }
+    .thanks-card:before{
+      content:"";position:absolute;z-index:-1;width:420px;height:420px;left:50%;top:-310px;
+      transform:translateX(-50%);border-radius:50%;
+      background:radial-gradient(circle,rgba(183,148,246,.22),rgba(128,90,213,.07) 48%,transparent 72%);
+      pointer-events:none
+    }
+    .thanks-mark{
+      display:grid;place-items:center;width:52px;height:52px;margin:0 auto 18px;border-radius:17px;
+      color:#E5D5FF;font-size:1.45rem;background:rgba(183,148,246,.14);
+      border:1px solid rgba(183,148,246,.28)
+    }
+    .thanks-kicker{color:#B794F6;font-size:.76rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase}
+    .thanks-title{margin:12px 0 18px;color:#F5F0FF;font-size:clamp(1.9rem,4.5vw,3.15rem);line-height:1.15;letter-spacing:-.045em}
+    .thanks-title span{
+      background:linear-gradient(110deg,#E5D5FF,#B794F6 55%,#9870E8);
+      -webkit-background-clip:text;background-clip:text;color:transparent
+    }
+    .thanks-message{max-width:690px;margin:0 auto;color:#B5A5D1;font-size:clamp(.96rem,1.5vw,1.08rem);line-height:1.9}
+    .thanks-signoff{margin:22px 0 0;color:#DCCBFA;font-size:.9rem;font-weight:650}
+
     /* PERFORMANCE PASS — preserve the glass look without expensive continuous GPU effects */
     html{scroll-behavior:smooth}
     body{background-attachment:scroll!important}
@@ -556,6 +585,7 @@
       <nav class="nav-links" id="nav-links" aria-label="Main navigation">
         <a href="#features">Features</a>
         <a href="#preview">App preview</a>
+        <a href="#thanks">Thanks</a>
         <a href="https://github.com/irtizah713-rgb/Studly">GitHub</a>
         <a class="nav-cta" href="#download">Get Studly ↗</a>
       </nav>
@@ -610,6 +640,19 @@
     </section>
   </main>
 
+
+    <section class="thanks-section section" id="thanks" aria-labelledby="thanks-heading">
+      <div class="wrap">
+        <div class="thanks-card">
+          <div class="thanks-mark" aria-hidden="true">✦</div>
+          <div class="thanks-kicker">A note of gratitude</div>
+          <h2 class="thanks-title" id="thanks-heading">Special thanks to <span>Sheikh Umar Sir.</span></h2>
+          <p class="thanks-message">A good teacher does more than share knowledge — they make learning feel worthwhile. Thank you, Sheikh Umar Sir, for your guidance, your dedication to teaching, and the encouragement you give your students. The lessons you share reach beyond the classroom, and the impact of a thoughtful teacher stays with students long after a lesson ends.</p>
+          <p class="thanks-signoff">With respect and heartfelt gratitude.</p>
+        </div>
+      </div>
+    </section>
+
     <section class="creator-section section" id="creator" aria-labelledby="creator-heading">
       <div class="wrap">
         <div class="creator-card">
@@ -642,7 +685,7 @@
         </div>
         <div>
           <h3 class="footer-title">Explore</h3>
-          <div class="footer-links"><a href="#features">Features</a><a href="#preview">App preview</a><a href="#download">Download</a><a href="#creator">Creator</a></div>
+          <div class="footer-links"><a href="#features">Features</a><a href="#preview">App preview</a><a href="#download">Download</a><a href="#thanks">Thanks</a><a href="#creator">Creator</a></div>
         </div>
         <div>
           <h3 class="footer-title">Project</h3>
