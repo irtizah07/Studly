@@ -563,6 +563,80 @@
       *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
     }
 
+
+    /* STUDLY REDESIGN — Midnight Focus / Manrope + DM Sans */
+    @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+    :root{
+      color-scheme:dark;
+      --bg:#080D14;--soft:#0D1621;--navy:#F3F6F8;--ink:#EAF0F4;
+      --muted:#9BAAB7;--line:rgba(190,210,225,.13);
+      --violet:#B6F36A;--violet-dark:#9DDB50;--emerald:#B6F36A;
+      --shadow:0 24px 70px rgba(0,0,0,.34);
+    }
+    html,body{background:#080D14!important;color:#EAF0F4;font-family:'DM Sans',sans-serif}
+    body{background:
+      radial-gradient(ellipse at 12% 5%,rgba(91,133,73,.16),transparent 34%),
+      radial-gradient(ellipse at 88% 20%,rgba(39,105,120,.14),transparent 32%),
+      linear-gradient(145deg,#080D14 0%,#0B131D 55%,#080D14 100%)!important}
+    h1,h2,h3,.brand,.creator-title,.thanks-title{font-family:'Manrope',sans-serif}
+    h1,h2{color:#F3F6F8}
+    .site-header{background:rgba(8,13,20,.82)!important;border-bottom:1px solid rgba(190,210,225,.12)!important;box-shadow:0 10px 35px rgba(0,0,0,.2)!important;backdrop-filter:blur(18px)!important;-webkit-backdrop-filter:blur(18px)!important}
+    .brand,.brand.footer-brand{color:#F3F6F8}
+    .brand-mark{background:linear-gradient(145deg,#B6F36A,#79C99B)!important;color:#101A14!important;box-shadow:0 8px 24px rgba(182,243,106,.18)!important}
+    .nav-links a{color:#B2C0CA}.nav-links a:hover{color:#B6F36A}
+    .nav-cta{background:#B6F36A!important;color:#101A14!important;border:1px solid rgba(255,255,255,.12)!important;box-shadow:0 8px 22px rgba(182,243,106,.14)!important}
+    .menu-toggle{color:#F3F6F8;background:#101A25;border:1px solid var(--line)}
+    .hero{background:transparent!important}
+    .eyebrow{color:#C8F79A;background:rgba(182,243,106,.08);border:1px solid rgba(182,243,106,.2);box-shadow:none}
+    .eyebrow-dot{background:#B6F36A;box-shadow:0 0 0 4px rgba(182,243,106,.13)}
+    .gradient-word,.creator-title span,.thanks-title span{background:linear-gradient(105deg,#D4F7A7,#B6F36A 58%,#79C99B)!important;-webkit-background-clip:text!important;background-clip:text!important;color:transparent!important}
+    .lead,.section-head p,.feature p{color:#A4B2BE}
+    .btn{border-radius:13px}
+    .btn-primary{background:#B6F36A!important;color:#101A14!important;border:1px solid rgba(255,255,255,.1);box-shadow:0 10px 28px rgba(182,243,106,.13)!important}
+    .btn-primary:hover{background:#C8F79A!important}
+    .btn-outline{color:#EAF0F4;background:rgba(255,255,255,.035);border:1px solid rgba(190,210,225,.2);box-shadow:none}
+    .btn-outline:hover{color:#B6F36A;border-color:rgba(182,243,106,.45);background:rgba(182,243,106,.06)}
+    .hero-visual,.showcase-frame,.feature{background:linear-gradient(145deg,rgba(20,32,45,.94),rgba(12,21,31,.96))!important;border:1px solid rgba(190,210,225,.14)!important;box-shadow:0 22px 60px rgba(0,0,0,.25),inset 0 1px 0 rgba(255,255,255,.035)!important}
+    .hero-visual{transform:none!important}
+    .hero-visual img,.showcase-frame img{border-radius:17px}
+    .float-tag{color:#EAF0F4;background:#142131;border:1px solid rgba(190,210,225,.16);box-shadow:0 12px 32px rgba(0,0,0,.28)}
+    .trust-row{color:#9BAAB7}
+    .section-soft{background:rgba(255,255,255,.018)!important;border-block:1px solid rgba(190,210,225,.08)}
+    .kicker{color:#B6F36A}
+    .feature{border-radius:18px!important;transition:transform .22s ease,border-color .22s ease,box-shadow .22s ease}
+    .feature:hover{transform:translateY(-5px);border-color:rgba(182,243,106,.3)!important;box-shadow:0 24px 55px rgba(0,0,0,.32)!important}
+    .feature-icon{color:#B6F36A;background:rgba(182,243,106,.09);border:1px solid rgba(182,243,106,.16);box-shadow:none}
+    .feature h3{color:#F0F4F7}
+    .download-panel{background:linear-gradient(135deg,#172536,#102A2B 72%,#172B24)!important;border:1px solid rgba(182,243,106,.2);box-shadow:0 28px 75px rgba(0,0,0,.3)}
+    .download-panel:before{background:radial-gradient(circle,rgba(182,243,106,.16),transparent 68%)}
+    .download-panel .kicker{color:#C8F79A!important}
+    .download-panel h2{color:#F5F8FA}
+    .download-panel p{color:#C1CDD6}
+    .download-panel .btn-primary{background:#B6F36A!important;color:#101A14!important}
+    .creator-card,.thanks-card{background:linear-gradient(145deg,rgba(20,32,45,.97),rgba(11,19,29,.98))!important;border:1px solid rgba(190,210,225,.14)!important;box-shadow:0 25px 75px rgba(0,0,0,.3),inset 0 1px 0 rgba(255,255,255,.035)!important}
+    .creator-eyebrow,.thanks-kicker{color:#B6F36A}
+    .creator-title,.thanks-title{color:#F3F6F8}
+    .creator-description,.thanks-message{color:#AAB8C4}
+    .creator-profile{background:rgba(7,13,20,.58);border-color:rgba(190,210,225,.13)}
+    .creator-profile-label,.creator-signature{color:#8FA0AE}
+    .creator-social{color:#EAF0F4;background:rgba(255,255,255,.035);border-color:rgba(190,210,225,.12)}
+    .creator-social:hover{background:rgba(182,243,106,.07);border-color:rgba(182,243,106,.35)}
+    .creator-social-icon{color:#B6F36A;background:rgba(182,243,106,.09);border-color:rgba(182,243,106,.16)}
+    .creator-social-text strong{color:#F3F6F8}.creator-social-text small{color:#A4B2BE}
+    .creator-social-arrow{color:#B6F36A}
+    .thanks-mark{color:#B6F36A;background:rgba(182,243,106,.09);border-color:rgba(182,243,106,.2)}
+    .thanks-signoff{color:#D5E9C4}
+    .site-footer{background:#060B11!important;border-top:1px solid rgba(190,210,225,.1);color:#B7C3CD}
+    .footer-brand{color:#F3F6F8}.footer-title{color:#F3F6F8}.footer-about{color:#95A5B2}
+    .footer-links a{color:#A8B6C1}.footer-links a:hover{color:#B6F36A}
+    .footer-bottom{border-top-color:rgba(190,210,225,.12);color:#81919E}
+    @media(max-width:600px){
+      .nav-links{background:rgba(8,13,20,.97)!important;border-bottom:1px solid rgba(190,210,225,.13)!important}
+      .hero{padding-top:56px}
+      .feature{padding:23px}
+    }
+    @media(prefers-reduced-motion:reduce){.feature,.btn,.nav-cta{transition:none!important}}
+
   </style>
   <!-- Google Analytics 4 -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-JW86DNQ6G9"></script>
