@@ -6,19 +6,19 @@
   <title>Studly — Your All-in-One Academic Workspace</title>
   <meta name="description" content="Plan smarter with Studly: track your syllabus, organise academic tasks, take study notes and focus with Pomodoro sessions. Your student productivity companion for Android.">
   <meta name="robots" content="index, follow">
-  <link rel="canonical" href="https://irtizah713-rgb.github.io/Studly/">
+  <link rel="canonical" href="https://irtizah07.github.io/Studly/">
   <link rel="icon" type="image/png" sizes="192x192" href="./app/src/main/res/mipmap-xxxhdpi/ic_launcher.png?v=2">
   <link rel="apple-touch-icon" href="./app/src/main/res/mipmap-xxxhdpi/ic_launcher.png?v=2">
-  <meta name="theme-color" content="#100B1B">
+  <meta name="theme-color" content="#F8FAFC">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Studly — Your All-in-One Academic Workspace">
   <meta property="og:description" content="Plan smarter, track progress, and stay consistent with Studly.">
-  <meta property="og:url" content="https://irtizah713-rgb.github.io/Studly/">
-  <meta property="og:image" content="https://irtizah713-rgb.github.io/Studly/img-u7532461602255063313-3-make-a-dark-cinematic-studly-launch-poster.jpg">
+  <meta property="og:url" content="https://irtizah07.github.io/Studly/">
+  <meta property="og:image" content="https://irtizah07.github.io/Studly/img-u7532461602255063313-3-make-a-dark-cinematic-studly-launch-poster.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Studly — Your All-in-One Academic Workspace">
   <meta name="twitter:description" content="Plan smarter, track progress, and stay consistent with Studly.">
-  <meta name="twitter:image" content="https://irtizah713-rgb.github.io/Studly/img-u7532461602255063313-3-make-a-dark-cinematic-studly-launch-poster.jpg">
+  <meta name="twitter:image" content="https://irtizah07.github.io/Studly/img-u7532461602255063313-3-make-a-dark-cinematic-studly-launch-poster.jpg">
   <style>
     :root{color-scheme:light;--bg:#fff;--soft:#f8fafc;--navy:#0f172a;--ink:#172033;--muted:#64748b;--line:#e2e8f0;--violet:#7c3aed;--violet-dark:#6d28d9;--emerald:#10b981;--shadow:0 18px 55px rgba(15,23,42,.09)}
     *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.65}a{color:inherit}
@@ -637,6 +637,108 @@
     }
     @media(prefers-reduced-motion:reduce){.feature,.btn,.nav-cta{transition:none!important}}
 
+  
+    /* STUDLY DESIGN SYSTEM — Indigo & Emerald */
+    :root {
+      color-scheme: light;
+      --bg:#F8FAFC; --surface:#FFFFFF; --surface-raised:#FFFFFF;
+      --border:#E2E8F0; --primary:#3B5BDB; --primary-light:#3B5BDB;
+      --tint:#E0E7FF; --accent:#10B981; --text:#1E293B; --text-muted:#64748B;
+      --shadow:0 16px 42px rgba(30,41,59,.07);
+    }
+    html,body { background:var(--bg)!important; color:var(--text)!important; }
+    body {
+      background:var(--bg)!important;
+      font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif!important;
+    }
+    .site-header { background:rgba(255,255,255,.9)!important; border-bottom:1px solid var(--border)!important; box-shadow:0 4px 18px rgba(30,41,59,.04)!important; }
+    .brand,.brand.footer-brand { color:var(--text)!important; }
+    .brand-mark { background:var(--primary)!important; color:#fff!important; box-shadow:0 6px 16px rgba(59,91,219,.2)!important; }
+    .nav-links a { color:var(--text-muted)!important; }
+    .nav-links a:hover,.footer-links a:hover { color:var(--primary)!important; }
+    .nav-cta,.btn-primary { background:var(--primary)!important; color:#fff!important; border:1px solid transparent!important; box-shadow:0 7px 18px rgba(59,91,219,.18)!important; }
+    .nav-cta:hover,.btn-primary:hover { background:#304CC2!important; color:#fff!important; }
+    .menu-toggle { color:var(--text)!important; background:var(--surface)!important; border:1px solid var(--border)!important; }
+    .hero { background:linear-gradient(180deg,#F8FAFC 0%,#F1F5F9 100%)!important; }
+    .eyebrow { color:var(--primary)!important; background:var(--tint)!important; border:1px solid #C7D2FE!important; box-shadow:none!important; }
+    .eyebrow-dot { background:var(--accent)!important; box-shadow:0 0 0 4px rgba(16,185,129,.12)!important; }
+    h1,h2,.feature h3,.creator-title,.thanks-title { color:var(--text)!important; }
+    .gradient-word,.creator-title span,.thanks-title span { background:linear-gradient(100deg,#3B5BDB,#748FFC)!important; -webkit-background-clip:text!important; background-clip:text!important; color:transparent!important; }
+    .lead,.section-head p,.feature p,.creator-description,.thanks-message { color:var(--text-muted)!important; }
+    .kicker,.creator-eyebrow,.thanks-kicker { color:var(--primary)!important; }
+    .btn-outline { color:var(--text)!important; background:var(--surface)!important; border:1px solid var(--border)!important; box-shadow:none!important; }
+    .btn-outline:hover { color:var(--primary)!important; border-color:var(--primary)!important; background:var(--tint)!important; }
+    .hero-visual,.showcase-frame,.feature,.creator-card,.thanks-card {
+      background:var(--surface)!important; border:1px solid var(--border)!important;
+      box-shadow:var(--shadow)!important; backdrop-filter:none!important; -webkit-backdrop-filter:none!important;
+    }
+    .hero-visual { transform:none!important; }
+    .float-tag { color:var(--text)!important; background:var(--surface)!important; border:1px solid var(--border)!important; box-shadow:0 8px 24px rgba(30,41,59,.1)!important; }
+    .trust-row { color:var(--text-muted)!important; }
+    .section-soft { background:#F1F5F9!important; border-block:1px solid var(--border)!important; }
+    .feature { border-radius:18px!important; }
+    .feature:hover { border-color:#C7D2FE!important; box-shadow:0 18px 42px rgba(30,41,59,.1)!important; }
+    .feature-icon { color:var(--primary)!important; background:var(--tint)!important; border:1px solid #C7D2FE!important; box-shadow:none!important; }
+    .download-panel { background:linear-gradient(135deg,#1E293B,#263B68)!important; border:1px solid #334155!important; box-shadow:0 22px 55px rgba(15,23,42,.16)!important; }
+    .download-panel h2 { color:#fff!important; }
+    .download-panel p { color:#CBD5E1!important; }
+    .download-panel .kicker { color:#A5B4FC!important; }
+    .download-panel .btn-primary { background:var(--accent)!important; color:#052E24!important; box-shadow:0 8px 20px rgba(16,185,129,.18)!important; }
+    .download-panel .btn-primary:hover { background:#34D399!important; }
+    .creator-profile { background:#F8FAFC!important; border:1px solid var(--border)!important; }
+    .creator-profile-label,.creator-signature { color:var(--text-muted)!important; }
+    .creator-social { color:var(--text)!important; background:var(--surface)!important; border:1px solid var(--border)!important; }
+    .creator-social:hover { background:var(--tint)!important; border-color:#A5B4FC!important; }
+    .creator-social-icon { color:var(--primary)!important; background:var(--tint)!important; border-color:#C7D2FE!important; }
+    .creator-social-text strong { color:var(--text)!important; }
+    .creator-social-text small { color:var(--text-muted)!important; }
+    .creator-social-arrow,.thanks-mark { color:var(--primary)!important; }
+    .thanks-mark { background:var(--tint)!important; border:1px solid #C7D2FE!important; }
+    .thanks-signoff { color:var(--text)!important; }
+    .site-footer { background:#0F172A!important; color:#CBD5E1!important; border-top:1px solid #334155!important; }
+    .site-footer .brand,.site-footer .footer-brand,.footer-title { color:#F8FAFC!important; }
+    .footer-about,.footer-links a { color:#94A3B8!important; }
+    .footer-bottom { border-top-color:#334155!important; color:#94A3B8!important; }
+    @media(max-width:600px) {
+      .nav-links { background:rgba(255,255,255,.98)!important; border-bottom:1px solid var(--border)!important; box-shadow:0 14px 24px rgba(30,41,59,.08)!important; }
+    }
+    @media(prefers-color-scheme:dark) {
+      :root {
+        color-scheme:dark;
+        --bg:#0F172A; --surface:#1E293B; --surface-raised:#273449;
+        --border:#334155; --primary:#3B5BDB; --primary-light:#748FFC;
+        --tint:#1E2A5A; --accent:#34D399; --text:#E2E8F0; --text-muted:#94A3B8;
+        --shadow:0 18px 48px rgba(0,0,0,.22);
+      }
+      html,body { background:var(--bg)!important; color:var(--text)!important; }
+      body { background:var(--bg)!important; }
+      .site-header { background:rgba(15,23,42,.92)!important; border-bottom:1px solid var(--border)!important; }
+      .brand,.brand.footer-brand,h1,h2,.feature h3,.creator-title,.thanks-title { color:var(--text)!important; }
+      .nav-links a { color:var(--text-muted)!important; }
+      .nav-links a:hover,.footer-links a:hover { color:var(--primary-light)!important; }
+      .hero { background:linear-gradient(180deg,#0F172A 0%,#111D32 100%)!important; }
+      .eyebrow { color:var(--primary-light)!important; background:var(--tint)!important; border-color:#334477!important; }
+      .gradient-word,.creator-title span,.thanks-title span { background:linear-gradient(100deg,#748FFC,#A5B4FC)!important; -webkit-background-clip:text!important; background-clip:text!important; color:transparent!important; }
+      .lead,.section-head p,.feature p,.creator-description,.thanks-message { color:var(--text-muted)!important; }
+      .kicker,.creator-eyebrow,.thanks-kicker { color:var(--primary-light)!important; }
+      .btn-outline { color:var(--text)!important; background:var(--surface)!important; border-color:var(--border)!important; }
+      .btn-outline:hover { color:var(--primary-light)!important; background:var(--tint)!important; border-color:var(--primary-light)!important; }
+      .hero-visual,.showcase-frame,.feature,.creator-card,.thanks-card { background:var(--surface)!important; border-color:var(--border)!important; box-shadow:var(--shadow)!important; }
+      .float-tag { color:var(--text)!important; background:var(--surface-raised)!important; border-color:var(--border)!important; }
+      .trust-row { color:var(--text-muted)!important; }
+      .section-soft { background:#111D32!important; border-color:var(--border)!important; }
+      .feature:hover { border-color:#5267B7!important; }
+      .feature-icon { color:var(--primary-light)!important; background:var(--tint)!important; border-color:#334477!important; }
+      .creator-profile { background:var(--surface-raised)!important; border-color:var(--border)!important; }
+      .creator-profile-label,.creator-signature,.creator-social-text small { color:var(--text-muted)!important; }
+      .creator-social { color:var(--text)!important; background:var(--surface-raised)!important; border-color:var(--border)!important; }
+      .creator-social:hover { background:var(--tint)!important; border-color:var(--primary-light)!important; }
+      .creator-social-icon,.thanks-mark { color:var(--primary-light)!important; background:var(--tint)!important; border-color:#334477!important; }
+      .creator-social-text strong,.thanks-signoff { color:var(--text)!important; }
+      .menu-toggle { color:var(--text)!important; background:var(--surface)!important; border-color:var(--border)!important; }
+      .nav-links { background:#0F172A!important; border-color:var(--border)!important; }
+    }
+
   </style>
   <!-- Google Analytics 4 -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-JW86DNQ6G9"></script>
@@ -648,7 +750,7 @@
   </script>
 
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"MobileApplication","name":"Studly","operatingSystem":"Android","applicationCategory":"EducationalApplication","description":"A student productivity app for syllabus tracking, academic tasks, study notes and focus sessions.","downloadUrl":"https://github.com/irtizah713-rgb/Studly/releases/download/v1.0.0/SyllabyTrackly.2.apk"}
+  {"@context":"https://schema.org","@type":"MobileApplication","name":"Studly","operatingSystem":"Android","applicationCategory":"EducationalApplication","description":"A student productivity app for syllabus tracking, academic tasks, study notes and focus sessions.","downloadUrl":"https://github.com/irtizah07/Studly/releases/download/v1.0.0/SyllabyTrackly.2.apk"}
   </script>
 </head>
 <body>
@@ -660,7 +762,7 @@
         <a href="#features">Features</a>
         <a href="#preview">App preview</a>
         <a href="#thanks">Thanks</a>
-        <a href="https://github.com/irtizah713-rgb/Studly">GitHub</a>
+        <a href="https://github.com/irtizah07/Studly">GitHub</a>
         <a class="nav-cta" href="#download">Get Studly ↗</a>
       </nav>
     </div>
@@ -673,8 +775,8 @@
           <h1>Make every study session <span class="gradient-word">count.</span></h1>
           <p class="lead">Meet Studly — your all-in-one academic workspace. Plan smarter, track your syllabus, organise tasks and build focused study habits in one place.</p>
           <div class="hero-actions">
-            <a class="btn btn-primary" href="https://github.com/irtizah713-rgb/Studly/releases/download/v1.0.0/SyllabyTrackly.2.apk">↓ Download for Android</a>
-            <a class="btn btn-outline" href="https://github.com/irtizah713-rgb/Studly">Explore on GitHub ↗</a>
+            <a class="btn btn-primary" href="https://github.com/irtizah07/Studly/releases/download/v1.0.0/SyllabyTrackly.2.apk">↓ Download for Android</a>
+            <a class="btn btn-outline" href="https://github.com/irtizah07/Studly">Explore on GitHub ↗</a>
           </div>
           <div class="microcopy">Android app · Student-focused · Open-source project</div>
           <div class="trust-row"><span>✓ Syllabus organisation</span><span>✓ Focus sessions</span><span>✓ Study progress</span></div>
@@ -709,7 +811,7 @@
         <div class="kicker">Start with Studly</div>
         <h2>Give your goals a workspace.</h2>
         <p>Bring your study plans, tasks and focus sessions together. Get Studly for Android.</p>
-        <a class="btn btn-primary" href="https://github.com/irtizah713-rgb/Studly/releases/download/v1.0.0/SyllabyTrackly.2.apk">↓ Download Studly APK</a>
+        <a class="btn btn-primary" href="https://github.com/irtizah07/Studly/releases/download/v1.0.0/SyllabyTrackly.2.apk">↓ Download Studly APK</a>
       </div>
     </section>
   </main>
@@ -741,7 +843,7 @@
               <span class="creator-social-main"><span class="creator-social-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor" stroke="none"/></svg></span><span class="creator-social-text"><strong>Irtiza</strong><small>@irtizah.4 · Instagram</small></span></span>
               <span class="creator-social-arrow" aria-hidden="true">↗</span>
             </a>
-            <a class="creator-social" href="https://github.com/irtizah713-rgb" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile of Irtiza">
+            <a class="creator-social" href="https://github.com/irtizah07" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile of Irtiza">
               <span class="creator-social-main"><span class="creator-social-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="21" height="21" fill="currentColor"><path d="M12 .9a11.1 11.1 0 0 0-3.51 21.63c.56.1.76-.24.76-.54v-2.08c-3.1.67-3.76-1.32-3.76-1.32-.51-1.29-1.24-1.63-1.24-1.63-1.01-.69.08-.68.08-.68 1.12.08 1.71 1.15 1.71 1.15 1 .1.76 2.27 3.35 1.62.1-.72.39-1.21.71-1.49-2.48-.28-5.09-1.24-5.09-5.52 0-1.22.44-2.21 1.15-2.99-.12-.28-.5-1.42.11-2.96 0 0 .94-.3 3.05 1.14a10.6 10.6 0 0 1 5.55 0c2.11-1.44 3.05-1.14 3.05-1.14.61 1.54.23 2.68.11 2.96.72.78 1.15 1.77 1.15 2.99 0 4.29-2.61 5.23-5.1 5.51.4.35.76 1.03.76 2.08v3.06c0 .3.2.65.77.54A11.1 11.1 0 0 0 12 .9Z"/></svg></span><span class="creator-social-text"><strong>GitHub</strong><small>github.com/irtizah713-rgb</small></span></span>
               <span class="creator-social-arrow" aria-hidden="true">↗</span>
             </a>
@@ -763,7 +865,7 @@
         </div>
         <div>
           <h3 class="footer-title">Project</h3>
-          <div class="footer-links"><a href="https://github.com/irtizah713-rgb/Studly">GitHub repository ↗</a><a href="https://github.com/irtizah713-rgb/Studly/releases">All releases ↗</a></div>
+          <div class="footer-links"><a href="https://github.com/irtizah07/Studly">GitHub repository ↗</a><a href="https://github.com/irtizah07/Studly/releases">All releases ↗</a></div>
         </div>
       </div>
       <div class="footer-bottom"><span>© 2026 Irtiza. All rights reserved.</span><span>Studly is created and maintained by Irtiza.</span></div>
