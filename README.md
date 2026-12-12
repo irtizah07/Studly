@@ -32,9 +32,6 @@
   <img src="./studly-app-preview.png" alt="Studly app screens showing academic tasks, focus mode and dashboard" width="92%" />
 </div>
 
-## ✨ About Studly
-
-**Studly** is an academic productivity workspace designed to help students organise their studies, manage everyday tasks, monitor progress and build consistent study habits.
 
 ## 🚀 Features
 
