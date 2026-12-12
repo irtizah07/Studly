@@ -68,7 +68,7 @@ Some broader collaboration and administration capabilities are part of the proje
   <img src="https://img.shields.io/badge/Download%20Studly-Android%20APK-22C55E?style=for-the-badge&logo=android&logoColor=white" alt="Download Studly Android APK" />
 </a>
 
-<br/><br/>
+<br/>
 
 <a href="https://github.com/irtizah713-rgb/Studly/releases">View all releases</a>
 
