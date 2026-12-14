@@ -1,3 +1,19 @@
+
+
+## ◈ Why Studly?
+
+Studly is designed to make student life more organised, productive, and rewarding.
+
+### ✦ Core Features
+
+- **Syllabus Tracker** — Organise subjects, chapters, and topics.
+- **Study Planner** — Plan study sessions and track progress.
+- **Focus Mode** — Stay productive with a built-in Pomodoro timer.
+- **Study Rooms** — Collaborate and study with others.
+- **XP & Rankings** — Make learning more engaging through rewards.
+- **Custom Themes** — Personalise your study environment.
+
+---
 <!-- Animated README header -->
 <div align="center">
 
